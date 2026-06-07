@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seomagicianph06-bot.github.io/one-source-denver-77943/sitemap.xml
+Sitemap: https://one-source-denver-77943.pages.dev/sitemap.xml
